@@ -2,7 +2,7 @@
 layout: page
 title: viewpoint motion prediction
 description: Predicting player viewpoint motion for cloud gaming, and using it to guide the video encoder (BEng project with AMD)
-img: assets/img/projects/viewpoint_thumb.png
+img: assets/img/projects/viewpoint_pointcloud.jpg
 importance: 3
 category: research
 ---
@@ -11,8 +11,6 @@ category: research
 <a href="https://github.com/jjzsilva9/viewpoint-prediction">Code</a> ·
 <a href="https://github.com/jjzsilva9/viewpoint-prediction/blob/main/Final_Year_Project%20(5).pdf">Report (PDF)</a>
 </p>
-
-A paper based on this work is **under review at IEEE VR 2027**.
 
 My final-year research project at the University of York, completed in partnership with AMD. It was presented at the **2025 AMD Global Technical Authors Conference**, where it won **second place** in its stream.
 
