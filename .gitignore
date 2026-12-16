@@ -25,3 +25,6 @@ assets/img/IMG_2079.jpg
 
 # CV is downloaded from the jjzsilva9/resume latest release at deploy time
 assets/pdf/cv.pdf
+
+# Generated at deploy time by bin/update_fun_facts.py
+assets/fun_facts.json
