@@ -28,7 +28,7 @@ I'm currently at the [University of Cambridge](https://www.cl.cam.ac.uk/research
 
 I've also completed two software engineering internships at Microsoft. In Edinburgh, I redesigned the installation process for a cloud-native distributed storage product, cutting deployment time 10×. In London, I worked on observability for Azure Operator Nexus, building automated end-to-end testing for its logs and giving customers more granular metrics.
 
-I have an MSc in Computer Science with Distinction from [Trinity College Dublin](https://www.tcd.ie/), and a First in Computer Science from the [University of York](https://www.york.ac.uk/), where I came 2nd in a cohort of around 200.
+I have an MSc in Computer Science with Distinction from [Trinity College Dublin](https://www.tcd.ie/), and a BEng in Computer Science from the [University of York](https://www.york.ac.uk/), where I graduated with First Class Honours and came 2nd in a cohort of around 200.
 
 You can see my [projects](/projects/) and [CV](/cv/) here, or get in touch by [email](mailto:jjzsilva99@gmail.com).
 
